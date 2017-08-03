@@ -79,59 +79,39 @@ Adding reset debt by staff
 Add features to custom msg system
 ​
 
-PlayerData yml file:
+**PlayerData yml file:**
 
-    default (no player data):
-
-
-    cardinfo
-
-With player data(outline):
-
-
+default (no player data):
     cardinfo:
 
+**With player data(outline):**
+
+    cardinfo:
     UUID NUMBER
-
         pin:
-
         username:
-
         password:
-
         debt:
-
         time:
-
         maxPointsToday:
-
         points:
  
 
-Example of the file with Player Data:
+**Example of the file with Player Data:**
 
 
     cardinfo:
-
       9629ee9f-770d-4606-a89c-6755a498ccbd:
-
         pin: 1086
-
         username: dogboy602k
-
         password: '123'
-
         debt: 246.0
-
         time: 1501704905
-
         maxPointsToday: 2.46
-
         points: 2.46
-
         auto: 0.0
 
-Example of the Config file :
+**Example of the Config file :**
 
     # Here you can confiqure various setting for players to obide by
     # you can look at my tutorial if you need help
@@ -224,27 +204,19 @@ Example of the Config file :
 
 
  
-Example of the Reward file :
+**Example of the Reward file :**
 
-rewards:
-
-  rank1:
-
-    name: MOD
-
-    cost: 100
-
-    command: manuadd %player% moderator
-
-    description: Get mod :D
-
-  rank2:
-    name: Gold
-
-    cost: 50
-
-    command: give %player% gold_block 10
-
-    description: Get 10 Gold Blocks 
+    rewards:
+      rank1:
+        name: MOD
+        cost: 100
+        command: manuadd %player% moderator
+        description: Get mod :D
+    
+      rank2:
+        name: Gold
+        cost: 50
+        command: give %player% gold_block 10
+        description: Get 10 Gold Blocks 
 
  
