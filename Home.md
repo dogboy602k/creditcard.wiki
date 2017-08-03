@@ -39,13 +39,19 @@ The Current Permissions(everything is on OP by default)
     creditcard.use.forgot- Permission to retrive your pin number
     
     creditcard.use.loan - Permission to take out a loan.
+    
     creditcard.use.reg - Permission to register for a credit-card.
+    
     creditcard.use.auto- Permission to auto pay loan
+    
     creditcard.use.loan.rankone - Permission to owe $1000 or less debt.
+    
     creditcard.use.loan.ranktwo - Permission to owe $2000 or less debt.
+    
     creditcard.use.loan.rankthree - Permission to owe $3000 or less debt.
+    
     creditcard.use.loan.rankfour - Permission to owe $4000 or less debt.
-    creditcard.use.loan.rankfive - Permission to owe $5000 or less debt.
+        creditcard.use.loan.rankfive - Permission to owe $5000 or less debt.
     creditcard.use.loan.ranksix - Permission to owe $6000 or less debt.
     creditcard.use.gui - Permission to use the GUI inventory to take loans and others that will be soon added
     creditcard.use.loan.defaultamount - Permission to have $500 or less debt.
