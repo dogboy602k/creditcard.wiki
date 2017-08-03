@@ -32,22 +32,21 @@ Players pay auto amounts to the debt they owe
 Players recieve points for taking loans to spend on rewards.
 ![](https://proxy.spigotmc.org/297c691e06cfb572478bc1f88cc41928fb47713e?url=http%3A%2F%2Fi.imgur.com%2FA2BNZiF.gif)
 The Current Permissions(everything is on OP by default)
-creditcard.use.pay - Permission to pay back the amount you owe.
-creditcard.use.owe - Permission to see the amount you owe.
-creditcard.use.forgot- Permission to retrive your pin number
-creditcard.use.loan - Permission to take out a loan.
-creditcard.use.reg - Permission to register for a credit-card.
-creditcard.use.auto- Permission to 
-auto pay loan
-creditcard.use.loan.rankone - Permission to owe $1000 or less debt.
-creditcard.use.loan.ranktwo - Permission to owe $2000 or less debt.
-creditcard.use.loan.rankthree - Permission to owe $3000 or less debt.
-creditcard.use.loan.rankfour - Permission to owe $4000 or less debt.
-creditcard.use.loan.rankfive - Permission to owe $5000 or less debt.
-creditcard.use.loan.ranksix - Permission to owe $6000 or less debt.
-creditcard.use.gui - Permission to use the GUI inventory to take loans and others that will be soon added
-creditcard.use.loan.defaultamount - Permission to have $500 or less debt.
-creditcard.use.basic - Includes all dark green permissions.
+    creditcard.use.pay - Permission to pay back the amount you owe.
+    creditcard.use.owe - Permission to see the amount you owe.
+    creditcard.use.forgot- Permission to retrive your pin number
+    creditcard.use.loan - Permission to take out a loan.
+    creditcard.use.reg - Permission to register for a credit-card.
+    creditcard.use.auto- Permission to auto pay loan
+    creditcard.use.loan.rankone - Permission to owe $1000 or less debt.
+    creditcard.use.loan.ranktwo - Permission to owe $2000 or less debt.
+    creditcard.use.loan.rankthree - Permission to owe $3000 or less debt.
+    creditcard.use.loan.rankfour - Permission to owe $4000 or less debt.
+    creditcard.use.loan.rankfive - Permission to owe $5000 or less debt.
+    creditcard.use.loan.ranksix - Permission to owe $6000 or less debt.
+    creditcard.use.gui - Permission to use the GUI inventory to take loans and others that will be soon added
+    creditcard.use.loan.defaultamount - Permission to have $500 or less debt.
+    creditcard.use.basic - Includes all dark green permissions.
 
 
 ![](https://proxy.spigotmc.org/206a68a58929ffba78ccffbcbf9b36fa82539612?url=http%3A%2F%2Fi.imgur.com%2FqOssdAF.gif)
