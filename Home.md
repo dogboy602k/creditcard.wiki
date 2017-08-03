@@ -81,85 +81,78 @@ Add features to custom msg system
 
 PlayerData yml file:
 
-default (no player data):
+    default (no player data):
 
-Code (Text):
 
-cardinfo
+    cardinfo
 
 With player data(outline):
 
-Code (Text):
 
-cardinfo:
+    cardinfo:
 
-UUID NUMBER
+    UUID NUMBER
 
-    pin:
+        pin:
 
-    username:
+        username:
 
-    password:
+        password:
 
-    debt:
+        debt:
 
-    time:
+        time:
 
-    maxPointsToday:
+        maxPointsToday:
 
-    points:
+        points:
  
 
 Example of the file with Player Data:
 
 
+    cardinfo:
 
-cardinfo:
+      9629ee9f-770d-4606-a89c-6755a498ccbd:
 
- 
+        pin: 1086
 
-cardinfo:
+        username: dogboy602k
 
-  9629ee9f-770d-4606-a89c-6755a498ccbd:
+        password: '123'
 
-    pin: 1086
+        debt: 246.0
 
-    username: dogboy602k
+        time: 1501704905
 
-    password: '123'
+        maxPointsToday: 2.46
 
-    debt: 246.0
+        points: 2.46
 
-    time: 1501704905
-
-    maxPointsToday: 2.46
-
-    points: 2.46
-
-    auto: 0.0
+        auto: 0.0
 
 Example of the Config file :
 
-# Here you can confiqure various setting for players to obide by
+    # Here you can confiqure various setting for players to obide by
 
-# you can look at my tutorial if you need help
+    # you can look at my tutorial if you need help
 
-# https://www.youtube.com/watch?v=p0b-JIqrCtE
+    # https://www.youtube.com/watch?v=p0b-JIqrCtE
 
-# https://www.youtube.com/watch?v=vUeSsbtX4E0&t=3s
+    # https://www.youtube.com/watch?v=vUeSsbtX4E0&t=3s
 
 
 
-debtdeadline: 30
+    debtdeadline: 30
 
-hackerdetect: true
+    hackerdetect: true
 
-intrestrate: .0375
+    intrestrate: .0375
 
-perdays: 7
+    perdays: 7
 
-rankone: 1000
-ranktwo: 2000
+    rankone: 1000
+    ranktwo: 2000
 
 rankthree: 3000
 
