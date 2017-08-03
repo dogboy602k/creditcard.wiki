@@ -6,15 +6,26 @@
 
 ![](https://proxy.spigotmc.org/c39ffb593f8b1a30d8e0951785f5b482d208c786?url=http%3A%2F%2Fi.imgur.com%2F8vYYuai.gif)Current Commands:
 /CreditCard loan <username> <needed amount> <four pin code> =This is for the player to loan money.
+
 /CreditCard owe <username> = This command allows the player to see how much money he/she owes.
+
 /CreditCard pay <username> <needed amount>=This command allows the player to pay their debt, specific amount
+
 /CreditCard pay <username> all =This command allows the player to pay their whole debt
+
 /CreditCard register <username> <password> =This command allows the player to register in order to be loan money
-/CreditCard forgot <username> <password> = This command allows the player to get their forgotten pin via passwor
+
+/CreditCard forgot <username> <password> = This command allows the player to get their forgotten pin via password
+
 /CreditCard gui <username> <four pin code>= This command opens up the GUI menu for players to use
+
 /CreditCard rewards = Lists the rewards
+
 /CreditCard rewards <reward name> <four pin code>= Gives the reward base on the reward name given
+
+
 /CreditCard auto<rauto pay amount> <four pin code>= Allows player to pay an amount automatically ever hour
+
 ![](https://proxy.spigotmc.org/058bf9c3ed03b9a477f785df15b047557c0eaf7b?url=http%3A%2F%2Fi.imgur.com%2F32LMZdl.gif)
 Allows users to be loan money and to pay it back. And is totally protected from other players trying to steal their money that they could be loaned.
 Players pay auto amounts to the debt they owe
