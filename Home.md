@@ -33,8 +33,11 @@ Players recieve points for taking loans to spend on rewards.
 ![](https://proxy.spigotmc.org/297c691e06cfb572478bc1f88cc41928fb47713e?url=http%3A%2F%2Fi.imgur.com%2FA2BNZiF.gif)
 The Current Permissions(everything is on OP by default)
     creditcard.use.pay - Permission to pay back the amount you owe.
+    
     creditcard.use.owe - Permission to see the amount you owe.
+    
     creditcard.use.forgot- Permission to retrive your pin number
+    
     creditcard.use.loan - Permission to take out a loan.
     creditcard.use.reg - Permission to register for a credit-card.
     creditcard.use.auto- Permission to auto pay loan
